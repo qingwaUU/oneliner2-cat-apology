@@ -12,3 +12,4 @@ const entry =
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), entry, "utf8");
+// Local check: node main.ts writes exactly the submitted one-line apology.
